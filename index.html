@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Privacy Policy – Vin Quiz: AI Learning & Exams</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Basic SEO -->
+  <meta name="description" content="Privacy Policy for Vin Quiz: AI Learning & Exams – an educational quiz & AI tutor app for Computer, CCC, Math & Competitive Exams." />
+  <meta name="keywords" content="Vin Quiz, Privacy Policy, CCC Exam, O Level, SSC Preparation, Railway Exam, GK Quiz, Math Quiz, AI Tutor, Gemini AI, Computer Course, ADCA, DCA, Competitive Exams, Free Quiz" />
+
+  <style>
+    :root {
+      --bg: #050816;
+      --bg-soft: #0b1020;
+      --accent: #6366f1;
+      --accent-soft: rgba(99, 102, 241, 0.1);
+      --accent-strong: #4f46e5;
+      --text: #e5e7eb;
+      --text-soft: #9ca3af;
+      --border-soft: #1f2937;
+      --danger: #f97373;
+      --card-radius: 18px;
+      --shadow-soft: 0 20px 40px rgba(15, 23, 42, 0.7);
+      --max-width: 960px;
+    }
+
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+      background: radial-gradient(circle at top, #111827 0, #020617 55%);
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Layout */
+    .page-wrapper {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* Top Bar */
+    .top-bar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(16px);
+      background: linear-gradient(
+        to bottom,
+        rgba(15, 23, 42, 0.95),
+        rgba(15, 23, 42, 0.7),
+        transparent
+      );
+      border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+    }
+
+    .top-bar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-logo {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      background: conic-gradient(
+        from 180deg,
+        #4f46e5,
+        #22c55e,
+        #06b6d4,
+        #eab308,
+        #ec4899,
+        #4f46e5
+      );
+      padding: 2px;
+    }
+
+    .brand-logo-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: inherit;
+      background: radial-gradient(circle at 30% 20%, #1f2937 0, #020617 55%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 700;
+      color: #e5e7eb;
+    }
+
+    .brand-text-title {
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+
+    .brand-text-sub {
+      font-size: 11px;
+      color: var(--text-soft);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 13px;
+    }
+
+    .nav-links a {
+      color: var(--text-soft);
+      text-decoration: none;
+      padding: 4px 0;
+      position: relative;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -3px;
+      width: 0;
+      height: 2px;
+      background: linear-gradient(90deg, #6366f1, #22d3ee);
+      border-radius: 999px;
+      transition: width 0.18s ease-out;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .pill {
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      padding: 4px 10px;
+      font-size: 11px;
+      color: var(--text-soft);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: radial-gradient(circle at top left, #0f172a 0, #020617 65%);
+    }
+
+    .pill-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: #22c55e;
+      box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.25);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 40px 0 24px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 2.2fr) minmax(0, 1.4fr);
+      gap: 28px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--accent-soft);
+      padding-bottom: 4px;
+    }
+
+    .hero-title {
+      font-size: clamp(26px, 4vw, 32px);
+      font-weight: 800;
+      line-height: 1.15;
+      margin: 2px 0 8px;
+      background: linear-gradient(120deg, #e5e7eb, #a5b4fc, #38bdf8);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero-sub {
+      font-size: 14px;
+      color: var(--text-soft);
+      max-width: 520px;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+      font-size: 11px;
+    }
+
+    .badge {
+      border-radius: 999px;
+      padding: 5px 11px;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      background: rgba(15, 23, 42, 0.8);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .badge span.icon {
+      font-size: 12px;
+    }
+
+    .hero-card {
+      border-radius: 20px;
+      background: radial-gradient(circle at 0 0, #1e293b 0, #020617 55%);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      box-shadow: var(--shadow-soft);
+      padding: 18px 18px 16px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 120% -10%, rgba(96, 165, 250, 0.38), transparent 58%);
+      opacity: 0.9;
+      pointer-events: none;
+    }
+
+    .hero-card-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-card-title {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--text-soft);
+      margin-bottom: 6px;
+    }
+
+    .hero-card-main {
+      font-size: 14px;
+      font-weight: 600;
+      color: #e5e7eb;
+      margin-bottom: 10px;
+    }
+
+    .hero-card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 11px;
+      color: var(--text-soft);
+    }
+
+    .hero-card-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .hero-card-meta strong {
+      font-weight: 600;
+      color: #e5e7eb;
+    }
+
+    .hero-card-foot {
+      margin-top: 12px;
+      border-top: 1px dashed rgba(148, 163, 184, 0.4);
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 11px;
+      color: var(--text-soft);
+    }
+
+    .hero-chip {
+      border-radius: 999px;
+      padding: 4px 9px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Main Card */
+    .policy-card {
+      margin: 8px 0 32px;
+      border-radius: 22px;
+      background: linear-gradient(
+          135deg,
+          rgba(15, 23, 42, 0.97),
+          rgba(15, 23, 42, 0.94)
+        ),
+        radial-gradient(circle at top left, #1d2438, #020617);
+      border: 1px solid rgba(148, 163, 184, 0.24);
+      box-shadow: var(--shadow-soft);
+      overflow: hidden;
+    }
+
+    .policy-header {
+      padding: 16px 18px;
+      border-bottom: 1px solid rgba(15, 23, 42, 0.9);
+      background: radial-gradient(circle at 0 0, rgba(79, 70, 229, 0.18), transparent 60%);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .policy-header-left {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      align-items: center;
+    }
+
+    .policy-title {
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .policy-updated {
+      font-size: 12px;
+      color: var(--text-soft);
+    }
+
+    .tag-pill {
+      border-radius: 999px;
+      padding: 5px 11px;
+      font-size: 11px;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .tag-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: #38bdf8;
+    }
+
+    .policy-body {
+      display: grid;
+      grid-template-columns: minmax(0, 220px) minmax(0, 1fr);
+      gap: 0;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      border-right: 1px solid rgba(15, 23, 42, 0.95);
+      padding: 14px 0 16px 14px;
+      background: radial-gradient(circle at 0 0, rgba(15, 23, 42, 0.6), transparent 70%);
+    }
+
+    .sidebar-title {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--text-soft);
+      margin: 0 0 10px;
+    }
+
+    .sidebar-nav {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 13px;
+    }
+
+    .sidebar-nav button {
+      all: unset;
+      cursor: pointer;
+      border-radius: 999px;
+      padding: 7px 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--text-soft);
+      transition: background 0.18s ease-out, color 0.18s ease-out,
+        transform 0.08s ease-out;
+    }
+
+    .sidebar-nav button:hover {
+      background: rgba(15, 23, 42, 0.9);
+      color: var(--text);
+      transform: translateX(2px);
+    }
+
+    .sidebar-nav button.active {
+      background: linear-gradient(90deg, rgba(99, 102, 241, 0.24), rgba(56, 189, 248, 0.18));
+      color: #e5e7eb;
+      border: 1px solid rgba(129, 140, 248, 0.5);
+    }
+
+    .sidebar-nav span.num {
+      font-size: 11px;
+      opacity: 0.8;
+    }
+
+    /* Content */
+    .content {
+      padding: 16px 18px 20px;
+    }
+
+    .section {
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px dashed rgba(30, 64, 175, 0.4);
+    }
+
+    .section:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .section h2 {
+      font-size: 15px;
+      margin: 0 0 6px;
+    }
+
+    .section p {
+      font-size: 13px;
+      line-height: 1.6;
+      color: var(--text-soft);
+      margin: 0 0 6px;
+    }
+
+    .section ul {
+      margin: 4px 0 6px 18px;
+      padding: 0;
+      font-size: 13px;
+      color: var(--text-soft);
+    }
+
+    .section li {
+      margin-bottom: 3px;
+    }
+
+    .highlight-box {
+      border-radius: 14px;
+      padding: 10px 11px;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      background: radial-gradient(circle at 0 0, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.96));
+      font-size: 12px;
+      color: var(--text-soft);
+    }
+
+    .highlight-box strong {
+      color: #e5e7eb;
+    }
+
+    .chips-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 4px;
+    }
+
+    .chip-sm {
+      border-radius: 999px;
+      padding: 3px 9px;
+      font-size: 11px;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      background: rgba(15, 23, 42, 0.9);
+      color: var(--text-soft);
+    }
+
+    /* FAQ (optional small block) */
+    .mini-faq {
+      margin-top: 4px;
+    }
+
+    .faq-item {
+      margin-top: 6px;
+      border-radius: 10px;
+      border: 1px solid rgba(30, 64, 175, 0.6);
+      background: rgba(15, 23, 42, 0.95);
+      overflow: hidden;
+    }
+
+    .faq-header {
+      padding: 7px 9px;
+      font-size: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .faq-header span.q {
+      font-weight: 500;
+      color: #e5e7eb;
+    }
+
+    .faq-header span.icon {
+      font-size: 14px;
+      opacity: 0.8;
+    }
+
+    .faq-body {
+      padding: 0 9px 7px;
+      font-size: 12px;
+      color: var(--text-soft);
+      display: none;
+    }
+
+    .faq-item.open .faq-body {
+      display: block;
+    }
+
+    /* Footer */
+    .footer {
+      padding: 18px 16px 26px;
+      border-top: 1px solid rgba(15, 23, 42, 0.95);
+      margin-top: auto;
+    }
+
+    .footer-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      font-size: 11px;
+      color: var(--text-soft);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .footer-links a {
+      color: var(--text-soft);
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      color: var(--text);
+      text-decoration: underline;
+    }
+
+    /* Back to top */
+    .to-top {
+      position: fixed;
+      right: 14px;
+      bottom: 14px;
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.5);
+      background: radial-gradient(circle at 0 0, #1e293b, #020617);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 18px;
+      color: #e5e7eb;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.9);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease-out, transform 0.18s ease-out;
+      z-index: 40;
+    }
+
+    .to-top.visible {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    .to-top:hover {
+      transform: translateY(-2px);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .top-bar-inner {
+        gap: 10px;
+      }
+      .nav-links {
+        display: none;
+      }
+      .hero {
+        padding-top: 26px;
+      }
+      .hero-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .policy-body {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .sidebar {
+        display: none;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-card {
+        margin-top: 4px;
+      }
+      .policy-header {
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrapper" id="top">
+    <!-- Top Bar -->
+    <header class="top-bar">
+      <div class="container top-bar-inner">
+        <div class="brand">
+          <div class="brand-logo">
+            <div class="brand-logo-inner">VQ</div>
+          </div>
+          <div>
+            <div class="brand-text-title">Vin Quiz</div>
+            <div class="brand-text-sub">AI Learning & Exams</div>
+          </div>
+        </div>
+
+        <div class="nav-links">
+          <a href="#intro">Overview</a>
+          <a href="#data">Data We Collect</a>
+          <a href="#ai-services">AI & Google Gemini</a>
+          <a href="#permissions">Permissions</a>
+          <a href="#children">Children</a>
+          <span class="pill">
+            <span class="pill-dot"></span>
+            Privacy-first app, no login
+          </span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <!-- Hero -->
+        <section class="hero" id="intro">
+          <div class="hero-grid">
+            <div>
+              <div class="eyebrow">Privacy Policy</div>
+              <h1 class="hero-title">Your learning. Your data.<br />On your device.</h1>
+              <p class="hero-sub">
+                This Privacy Policy explains how <strong>Vin Quiz: AI Learning & Exams</strong> handles your
+                information. In simple terms: we don’t run our own user-data server, we don’t require login, and almost
+                everything stays on your phone.
+              </p>
+              <div class="badge-row">
+                <div class="badge">
+                  <span class="icon">🔐</span>
+                  <span>No mandatory sign-up / login</span>
+                </div>
+                <div class="badge">
+                  <span class="icon">📱</span>
+                  <span>Data stored locally on device</span>
+                </div>
+                <div class="badge">
+                  <span class="icon">🤖</span>
+                  <span>AI Tutor powered by Google Gemini</span>
+                </div>
+              </div>
+            </div>
+
+            <aside class="hero-card">
+              <div class="hero-card-inner">
+                <div class="hero-card-title">App Snapshot</div>
+                <div class="hero-card-main">
+                  Vin Quiz: AI Learning & Exams
+                </div>
+                <div class="hero-card-meta">
+                  <span>📚 <strong>Focus:</strong> Computer, CCC, Math & Competitive Exams</span>
+                  <span>👨‍💻 <strong>Developer:</strong> Vinkal Prajapati (vinkal041)</span>
+                  <span>🧠 <strong>AI Tutor:</strong> Google Gemini API</span>
+                </div>
+                <div class="hero-card-foot">
+                  <div>
+                    <div style="font-weight:600;font-size:11px;color:#e5e7eb;">
+                      Last Updated: January&nbsp;2025
+                    </div>
+                    <div>Applies to Vin Quiz Android app & official website.</div>
+                  </div>
+                  <div class="hero-chip">
+                    <span>✅</span>
+                    <span>Privacy-focused design</span>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <!-- Main Policy Card -->
+        <section class="policy-card">
+          <header class="policy-header">
+            <div class="policy-header-left">
+              <div>
+                <div class="policy-title">Privacy Policy – Vin Quiz</div>
+                <div class="policy-updated">
+                  Effective from January 2025 • Last updated date will be revised when this policy changes.
+                </div>
+              </div>
+            </div>
+            <div class="tag-pill">
+              <span class="tag-dot"></span>
+              <span>We do NOT run a personal-data backend server.</span>
+            </div>
+          </header>
+
+          <div class="policy-body">
+            <!-- Sidebar (desktop) -->
+            <aside class="sidebar">
+              <div class="sidebar-title">Quick Sections</div>
+              <nav class="sidebar-nav" id="sidebarNav">
+                <button data-target="section-intro" class="active">
+                  <span class="num">1.</span> Introduction
+                </button>
+                <button data-target="section-data">
+                  <span class="num">2.</span> Information We Collect
+                </button>
+                <button data-target="section-ai">
+                  <span class="num">3.</span> AI Services & Google Gemini
+                </button>
+                <button data-target="section-permissions">
+                  <span class="num">4.</span> App Permissions
+                </button>
+                <button data-target="section-storage">
+                  <span class="num">5.</span> Data Storage & Security
+                </button>
+                <button data-target="section-children">
+                  <span class="num">6.</span> Children’s Privacy
+                </button>
+                <button data-target="section-changes">
+                  <span class="num">7.</span> Changes to Policy
+                </button>
+                <button data-target="section-contact">
+                  <span class="num">8.</span> Contact Details
+                </button>
+              </nav>
+            </aside>
+
+            <!-- Content -->
+            <div class="content">
+              <!-- 1. Introduction -->
+              <section id="section-intro" class="section">
+                <h2>1. Introduction</h2>
+                <p>
+                  <strong>Vin Quiz</strong> is an educational Android application and learning companion for
+                  Computer, CCC, ADCA, Tally, Maths, GK and various competitive exams like SSC, Railway and Banking.
+                  The app also provides an <strong>AI Tutor</strong> powered by Google Gemini to help explain concepts,
+                  solve questions and support self-study.
+                </p>
+                <p>
+                  This Privacy Policy describes what information is collected when you use Vin Quiz, how that
+                  information is used, and what choices you have. By installing or using the app, you agree to the
+                  practices described here.
+                </p>
+                <div class="highlight-box">
+                  <strong>Key Point:</strong> We do <u>not</u> run our own user-data server and we do <u>not</u> require
+                  account login. Almost all app-related data (quiz progress, settings, AI chat history) is stored
+                  locally on your device.
+                </div>
+              </section>
+
+              <!-- 2. Information We Collect -->
+              <section id="section-data" class="section">
+                <h2>2. Information We Collect</h2>
+                <p>
+                  Vin Quiz is designed to be privacy-friendly. We avoid collecting personally identifiable
+                  information wherever possible. The app mainly stores data <strong>locally on your device</strong>
+                  for educational and personalization purposes.
+                </p>
+
+                <p><strong>2.1. Basic Name / Display Name (Optional)</strong></p>
+                <p>
+                  Inside the app you may optionally enter your name so the app can display a personalized greeting
+                  (e.g., “Welcome, [Your Name]”). This name is:
+                </p>
+                <ul>
+                  <li>Stored locally using Android DataStore / local storage.</li>
+                  <li>Not uploaded to a server managed by the developer.</li>
+                  <li>Used only inside the app for display and minor personalization.</li>
+                </ul>
+
+                <p><strong>2.2. Quiz Data & Learning Preferences</strong></p>
+                <p>
+                  To support your learning progress, Vin Quiz may store information such as:
+                </p>
+                <ul>
+                  <li>Quiz scores, attempts, correct / incorrect answers.</li>
+                  <li>Selected subjects, exam categories (CCC, SSC, Railway, etc.).</li>
+                  <li>App preferences, such as dark mode, language or onboarding flags.</li>
+                </ul>
+                <p>
+                  This data is stored locally on your device and is <strong>not linked to any online user account</strong>
+                  by the developer.
+                </p>
+
+                <p><strong>2.3. AI Chat History (AI Tutor)</strong></p>
+                <p>
+                  When you use the AI Tutor, your conversation history is saved so that you can resume or review your previous chats.
+                  The app:
+                </p>
+                <ul>
+                  <li>Saves AI conversation history in a local file (e.g. <code>chat_history_v2.json</code>) on your device.</li>
+                  <li>Does <strong>not</strong> send this history to any server controlled by the developer.</li>
+                  <li>Uses this history only to show you previous messages within the app.</li>
+                </ul>
+
+                <p><strong>2.4. No Sensitive Personal Data</strong></p>
+                <p>
+                  Vin Quiz does <strong>not</strong> ask you to provide sensitive personal information such as:
+                </p>
+                <ul>
+                  <li>Aadhaar number, PAN, bank details, payment card numbers.</li>
+                  <li>Government ID, address, exact location.</li>
+                  <li>Medical, biometric or similar highly sensitive data.</li>
+                </ul>
+                <p>
+                  Please do <strong>not</strong> enter such details in any quiz, feedback form or AI chat.
+                </p>
+              </section>
+
+              <!-- 3. AI Services -->
+              <section id="section-ai" class="section">
+                <h2>3. AI Services & Google Gemini</h2>
+                <p>
+                  Vin Quiz uses the <strong>Google Gemini API</strong> to power its AI Tutor features (explanations,
+                  doubt-solving, coding help, etc.). When you chat with the AI Tutor:
+                </p>
+                <ul>
+                  <li>Your question / prompt text is sent from the app to Google’s servers for processing.</li>
+                  <li>Google Gemini generates an answer, which is then shown to you in the app.</li>
+                </ul>
+
+                <p><strong>What we <u>do not</u> send intentionally:</strong></p>
+                <ul>
+                  <li>We do not intentionally send your phone number, email address or other identifiers.</li>
+                  <li>
+                    We do not attach your optional display name to the prompt unless you manually type it inside the
+                    chat.
+                  </li>
+                </ul>
+
+                <p><strong>Your responsibility while chatting with AI:</strong></p>
+                <ul>
+                  <li>Avoid sharing highly sensitive personal information in the AI chat.</li>
+                  <li>Do not send passwords, bank details or private identity details.</li>
+                </ul>
+
+                <p>
+                  Google processes the AI request according to its own <strong>Terms of Service</strong> and
+                  <strong>Privacy Policy</strong>. Please review Google’s official documentation for details on how
+                  Google handles data sent to Gemini.
+                </p>
+
+                <div class="highlight-box">
+                  <strong>Important:</strong> AI-generated explanations may sometimes be incomplete or incorrect.
+                  Always verify critical exam-related information from your textbooks, official syllabus or trusted
+                  study material.
+                </div>
+              </section>
+
+              <!-- 4. Permissions -->
+              <section id="section-permissions" class="section">
+                <h2>4. App Permissions Used</h2>
+                <p>
+                  At present, Vin Quiz uses <strong>minimal permissions</strong> necessary for basic functioning and AI communication.
+                </p>
+
+                <p><strong>4.1. INTERNET</strong></p>
+                <ul>
+                  <li>Used to send your AI Tutor questions to the Google Gemini API.</li>
+                  <li>Required for fetching AI-generated responses and any online content the app may need.</li>
+                </ul>
+
+                <p><strong>Permissions we do NOT use:</strong></p>
+                <ul>
+                  <li>No access to your contacts or SMS.</li>
+                  <li>No access to your photos, gallery or camera (unless clearly added in a future feature and explained).</li>
+                  <li>No access to call logs, microphone, or precise location for normal quiz & AI use.</li>
+                </ul>
+
+                <div class="chips-row">
+                  <div class="chip-sm">No mandatory account</div>
+                  <div class="chip-sm">No background data selling</div>
+                  <div class="chip-sm">Minimal permissions only</div>
+                </div>
+              </section>
+
+              <!-- 5. Storage & Security -->
+              <section id="section-storage" class="section">
+                <h2>5. Data Storage & Security</h2>
+                <p>
+                  Vin Quiz is primarily <strong>offline-friendly</strong>. Your learning data is usually kept on your
+                  own device.
+                </p>
+
+                <p><strong>5.1. Local Storage</strong></p>
+                <ul>
+                  <li>Quiz progress, scores, and preferences are stored on your device’s internal storage.</li>
+                  <li>AI chat history is stored in a local JSON file for your own reference.</li>
+                  <li>No central user-database is maintained by the developer for this app.</li>
+                </ul>
+
+                <p><strong>5.2. Uninstalling the App</strong></p>
+                <p>
+                  When you uninstall Vin Quiz, Android typically removes the app’s local data (including quiz history,
+                  settings and chat history) as part of the uninstall process.
+                </p>
+
+                <p><strong>5.3. Security Measures & Limitations</strong></p>
+                <ul>
+                  <li>
+                    The app is built with reasonable coding practices to reduce misuse and unauthorized access.
+                  </li>
+                  <li>
+                    However, no app or system can be 100% secure. Your device security (screen lock, not sharing your
+                    phone, etc.) is also important.
+                  </li>
+                </ul>
+
+                <div class="highlight-box">
+                  <strong>Note:</strong> The developer is not responsible for data loss or exposure caused by malware
+                  on your device, rooted devices, unofficial app versions or device theft.
+                </div>
+              </section>
+
+              <!-- 6. Children -->
+              <section id="section-children" class="section">
+                <h2>6. Children’s Privacy</h2>
+                <p>
+                  Vin Quiz is suitable for students preparing for school and competitive exams, including teenagers.
+                  The app is designed primarily for users aged <strong>13 and above</strong>.
+                </p>
+                <p>
+                  We do not knowingly collect additional personal data from children. Since the app does not require
+                  login, we generally do not know the real age of any user.
+                </p>
+                <p><strong>For parents / guardians:</strong></p>
+                <ul>
+                  <li>We recommend supervising children while using AI chat.</li>
+                  <li>Guide them not to share personal details (address, phone, school, etc.) in any chat or quiz.</li>
+                  <li>Encourage them to treat AI responses as learning support, not as a replacement for teachers.</li>
+                </ul>
+              </section>
+
+              <!-- 7. Changes -->
+              <section id="section-changes" class="section">
+                <h2>7. Changes to This Privacy Policy</h2>
+                <p>
+                  The developer may update or revise this Privacy Policy from time to time, for example when:
+                </p>
+                <ul>
+                  <li>New features or subjects are added in Vin Quiz.</li>
+                  <li>Additional permissions or integrations become necessary.</li>
+                  <li>Legal, regulatory or platform requirements change.</li>
+                </ul>
+                <p>
+                  Whenever this policy is updated, the <strong>“Last Updated”</strong> date at the top will be modified.
+                  Your continued use of the app after changes means you accept the updated Policy.
+                </p>
+
+                <div class="mini-faq">
+                  <div class="faq-item" data-faq>
+                    <div class="faq-header">
+                      <span class="q">Will you notify me inside the app if there is a major change?</span>
+                      <span class="icon">+</span>
+                    </div>
+                    <div class="faq-body">
+                      For significant changes affecting how your data is handled, the developer may add a short in-app
+                      notice or highlight the update in the “About / Info” section so that you can review the new terms.
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <!-- 8. Contact -->
+              <section id="section-contact" class="section">
+                <h2>8. Contact Us</h2>
+                <p>
+                  If you have any questions, concerns or requests related to this Privacy Policy or how Vin Quiz handles
+                  data, you can contact the developer:
+                </p>
+                <ul>
+                  <li><strong>Developer:</strong> Vinkal Prajapati (vinkal041)</li>
+                  <li><strong>Email:</strong> <a href="mailto:vinkal93041@gmail.com">vinkal93041@gmail.com</a></li>
+                  <li><strong>Website:</strong> <a href="https://vinkal93.github.io" target="_blank" rel="noopener">https://vinkal93.github.io</a></li>
+                </ul>
+                <p>
+                  For technical issues or support related to quiz content, features, bugs or suggestions, you can also
+                  reach out via email from within the app’s “Help & FAQ” section.
+                </p>
+              </section>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <div>
+          © 2024–2025 <strong>Vinkal Prajapati (vinkal041)</strong> • All Rights Reserved · Vin Quiz
+        </div>
+        <div class="footer-links">
+          <a href="#top">Back to top</a>
+          <a href="mailto:vinkal93041@gmail.com">Contact Support</a>
+          <a href="https://vinkal93.github.io" target="_blank" rel="noopener">Developer Website</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to top FAB -->
+    <button class="to-top" id="toTopBtn" aria-label="Back to top">↑</button>
+  </div>
+
+  <script>
+    // Sidebar section highlight on click
+    const sidebarNav = document.getElementById("sidebarNav");
+    if (sidebarNav) {
+      sidebarNav.addEventListener("click", (e) => {
+        const btn = e.target.closest("button[data-target]");
+        if (!btn) return;
+
+        // Scroll to section
+        const targetId = btn.getAttribute("data-target");
+        const section = document.getElementById(targetId);
+        if (section) {
+          const offsetTop = section.getBoundingClientRect().top + window.scrollY - 80;
+          window.scrollTo({ top: offsetTop, behavior: "smooth" });
+        }
+
+        // Active state
+        sidebarNav.querySelectorAll("button").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+      });
+    }
+
+    // FAQ toggle
+    document.querySelectorAll("[data-faq]").forEach((item) => {
+      const header = item.querySelector(".faq-header");
+      header.addEventListener("click", () => {
+        const open = item.classList.toggle("open");
+        const icon = header.querySelector(".icon");
+        if (icon) icon.textContent = open ? "−" : "+";
+      });
+    });
+
+    // Back to top button visibility
+    const toTopBtn = document.getElementById("toTopBtn");
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 260) {
+        toTopBtn.classList.add("visible");
+      } else {
+        toTopBtn.classList.remove("visible");
+      }
+    });
+
+    toTopBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>
+</body>
+</html>
